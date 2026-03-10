@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heritage Poultry Farms | Fresh & Organic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Poppins', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&q=80&w=1920'); background-size: cover; background-position: center; }
+        .whatsapp-float { position: fixed; bottom: 20px; right: 20px; background-color: #25d366; color: white; width: 60px; height: 60px; border-radius: 50px; text-align: center; font-size: 30px; box-shadow: 2px 2px 10px rgba(0,0,0,0.2); z-index: 100; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; }
+        .whatsapp-float:hover { transform: scale(1.1); background-color: #128c7e; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-800">
+
+    <!-- CONFIGURATION: Replace with your number (International Format, no + or spaces) -->
+    <script>
+        const OWNER_PHONE = "15551234567"; // Example: 15551234567
+        
+        function sendWhatsApp(message) {
+            const encodedMsg = encodeURIComponent(message);
+            window.open(`https://wa.me/${OWNER_PHONE}?text=${encodedMsg}`, '_blank');
+        }
+    </script>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="javascript:void(0)" onclick="sendWhatsApp('Hello! I have a question about your farm.')" class="whatsapp-float">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-amber-700 flex items-center gap-2">
+                <i class="fas fa-egg"></i> HERITAGE FARMS
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium items-center">
+                <a href="#about" class="hover:text-amber-600">Our Story</a>
+                <a href="#products" class="hover:text-amber-600">Products</a>
+                <button onclick="sendWhatsApp('Hello, I would like to place an order.')" class="bg-amber-600 text-white px-5 py-2 rounded-full hover:bg-amber-700 transition">Order Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="h-screen hero-gradient flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-3xl">
+            <span class="uppercase tracking-widest text-sm mb-4 block font-semibold text-amber-400">Pasture-Raised & Organic</span>
+            <h1 class="text-5xl md:text-7xl mb-6">Pure Quality from Our Nest to Your Table</h1>
+            <p class="text-lg mb-8 text-stone-200">Experience the difference of ethically raised poultry, hormone-free feed, and sunshine-filled lives.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#products" class="bg-amber-600 hover:bg-amber-700 px-8 py-4 rounded-lg font-bold transition">Explore Products</a>
+                <button onclick="sendWhatsApp('Hi! I saw your video on Instagram and want to learn more about the farm.')" class="bg-white/10 backdrop-blur-md border border-white/30 hover:bg-white/20 px-8 py-4 rounded-lg font-bold transition">Chat with Farmer</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-stone-100">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl mb-4">Our Farm Fresh Goods</h2>
+                <p class="text-stone-600 max-w-2xl mx-auto">Straight from the farm to your kitchen. Quality you can taste in every bite.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1582722872445-44ad5c7c0462?auto=format&fit=crop&q=80&w=800" alt="Brown Eggs" class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Pasture-Raised Eggs</h3>
+                        <p class="text-stone-600 mb-4">Rich golden yolks from chickens fed a diverse, natural diet.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-700 font-bold text-lg">$6.50 / Dozen</span>
+                            <button onclick="sendWhatsApp('Hello! I would like to order 2 dozen Pasture-Raised Eggs.')" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition flex items-center gap-2">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1587593810167-a84920ea0781?auto=format&fit=crop&q=80&w=800" alt="Whole Chicken" class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Whole Heritage Chicken</h3>
+                        <p class="text-stone-600 mb-4">Slow-grown for superior flavor and succulent texture.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-700 font-bold text-lg">$18.00 ea</span>
+                            <button onclick="sendWhatsApp('Hello! I would like to order a Whole Heritage Chicken.')" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition flex items-center gap-2">
+                                <i class="fab fa-whatsapp"></i> Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1606041008023-472dfb5e530f?auto=format&fit=crop&q=80&w=800" alt="Chicks" class="h-64 w-full object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Day-Old Chicks</h3>
+                        <p class="text-stone-600 mb-4">Healthy, vaccinated heritage breeds for your own backyard.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-amber-700 font-bold text-lg">$4.00 / Chick</span>
+                            <button onclick="sendWhatsApp('Hi! I am interested in buying Day-Old Chicks. What breeds do you have available?')" class="bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition flex items-center gap-2">
+                                <i class="fab fa-whatsapp"></i> Inquire
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-2xl font-bold mb-4 text-amber-500">Heritage Farms</h3>
+            <p class="text-stone-400 mb-6">Click any button above to chat with us directly on WhatsApp!</p>
+            <div class="text-stone-500 text-sm">
+                &copy; 2024 Heritage Poultry Farm.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
